@@ -1,0 +1,56 @@
+{
+  "kind": "build_request",
+  "title": "Show a cute cat picture on the Success screen after clicking Yes",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Add a cute cat picture to the success/celebration UI that appears after the user clicks the “Yes! 💕” button, by updating the SuccessMessage component to render a static image from the generated assets directory.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "When u press yes add a picture of a cute cat"
+        ]
+      },
+      "acceptanceCriteria": [
+        "After clicking “Yes! 💕”, the success screen shows a cute cat image in addition to the existing success text and celebration effects.",
+        "The cat image is loaded from a local static asset path under /assets/generated/ (not from an external URL).",
+        "The image includes appropriate English alt text (e.g., \"Cute cat\")."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Add the required generated cat image asset to frontend/public/assets/generated and ensure it is referenced by filename consistently from the React UI.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "When u press yes add a picture of a cute cat"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The new cat image file exists at frontend/public/assets/generated with the exact filename specified in imageRequirements.required.",
+        "The UI successfully renders the image without broken links in the deployed build."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not edit files under frontend/src/components/ui (shadcn/ui) or other immutablePaths listed in SYSTEM_CONTEXT.",
+    "Keep the backend unchanged (no new Motoko methods) for this request."
+  ],
+  "nonGoals": [
+    "Changing the existing proposal text, fireworks behavior, floating hearts behavior, or success sound effect.",
+    "Adding any backend persistence or API calls related to the cat image."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Cute cat illustration, pastel Valentine vibe, clean background/transparent cutout (cute-cat.dim_768x768.png)"
+    ],
+    "edits": []
+  }
+}

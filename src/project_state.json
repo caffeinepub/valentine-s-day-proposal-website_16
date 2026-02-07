@@ -1,0 +1,244 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 15,
+  "summary": "A React + Tailwind single-page “Valentine’s Day Proposal Website” with interactive Yes/No buttons, a success/celebration screen, fireworks overlay, success sound, and floating heart background. The repo also includes expanded ICP scaffolding: Internet Identity + actor/query hooks, an (still minimal) Motoko backend entrypoint, and a build-template workspace containing deployment/config scripts and a bundled shadcn/ui component library for reusable UI primitives.",
+  "existing_features": [
+    {
+      "id": "IF-1",
+      "title": "Valentine proposal landing screen",
+      "synonyms": [
+        "proposal prompt",
+        "main proposal card"
+      ],
+      "description": "Displays the main proposal question inside a styled card with two prominent actions (Yes/No) on a themed Valentine background.",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-2",
+      "title": "Funny “No” button text cycling",
+      "synonyms": [
+        "no button easter egg",
+        "rejection text rotation"
+      ],
+      "description": "Each click on “No” cycles the button label through a list of humorous prompts and resets back to “No” after a full cycle.",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-3",
+      "title": "Success/celebration screen",
+      "synonyms": [
+        "acceptance screen",
+        "yes screen"
+      ],
+      "description": "After clicking “Yes”, the UI transitions to a success message card with celebratory copy and visuals.",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-4",
+      "title": "Floating hearts animated background",
+      "synonyms": [
+        "background hearts",
+        "ambient hearts"
+      ],
+      "description": "Renders a set of randomly positioned hearts that float upward using CSS keyframes for a dense romantic ambiance.",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-5",
+      "title": "Fireworks overlay animation",
+      "synonyms": [
+        "SVG fireworks",
+        "particle fireworks"
+      ],
+      "description": "Renders an SVG overlay that launches firework rockets and explodes them into particles with simple gravity-based motion, intended to run briefly during celebration.",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-6",
+      "title": "Success sound effect playback",
+      "synonyms": [
+        "audio feedback",
+        "bubbly achievement sound"
+      ],
+      "description": "On “Yes” click, attempts to play a remote bubbly achievement sound effect; failures are silently ignored.",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-7",
+      "title": "Valentine theme tokens and Tailwind configuration",
+      "synonyms": [
+        "Valentine palette",
+        "Tailwind theme extension"
+      ],
+      "description": "Defines Valentine-specific color tokens (pink/purple/deep/red) via CSS variables and Tailwind theme extensions, plus custom animation utilities (float-up, celebration-heart, fade/scale/bounce).",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-8",
+      "title": "Internet Identity authentication provider (ICP)",
+      "synonyms": [
+        "II auth context",
+        "AuthClient wrapper"
+      ],
+      "description": "Provides an InternetIdentityProvider and useInternetIdentity hook to initialize/load an AuthClient, manage login/logout, store an Identity in state, and expose login lifecycle status flags.",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-9",
+      "title": "Backend actor creation hook with React Query caching",
+      "synonyms": [
+        "useActor",
+        "actor factory hook"
+      ],
+      "description": "Creates an anonymous or authenticated ICP actor depending on the current identity, caches it via TanStack React Query keyed by principal, and invalidates/refetches non-actor queries when the actor changes.",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-10",
+      "title": "React Query client integration",
+      "synonyms": [
+        "QueryClientProvider setup"
+      ],
+      "description": "Initializes a QueryClient and wraps the app with QueryClientProvider to support cached queries/hooks across the component tree.",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-11",
+      "title": "Backend canister scaffold (empty Motoko actor)",
+      "synonyms": [
+        "Motoko canister skeleton"
+      ],
+      "description": "Includes a Motoko backend entry point defining an empty actor, indicating ICP canister scaffolding without implemented backend functionality.",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-12",
+      "title": "Placeholder queries module",
+      "synonyms": [
+        "useQueries stub"
+      ],
+      "description": "Provides an intentionally empty useQueries hook module indicating no backend queries are currently required for the frontend-focused app.",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-13",
+      "title": "shadcn/ui component library included (template workspace)",
+      "synonyms": [
+        "shadcn ui primitives",
+        "ui component kit"
+      ],
+      "description": "Repository now contains a shadcn/ui-style component library (many UI primitives under build-template/src/frontend/src/components/ui) intended for reuse in the frontend/template scaffold.",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-14",
+      "title": "Build-template workspace and ICP deployment scaffolding",
+      "synonyms": [
+        "build template",
+        "template workspace",
+        "icp yaml deploy scripts"
+      ],
+      "description": "Adds/updates a build-template workspace including Dockerfile, workspace package management, ICP canister YAMLs, and helper scripts (e.g., deploy.sh, resize/prune images), providing a standardized build/deploy template alongside the app.",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-15",
+      "title": "Client-side storage utility",
+      "synonyms": [
+        "StorageClient",
+        "storage helper"
+      ],
+      "description": "Introduces a StorageClient utility module for client-side persistence/abstraction (frontend/src/utils/StorageClient.ts).",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-16",
+      "title": "Custom ESLint rules and config for ICP React template",
+      "synonyms": [
+        "build-template eslint rules",
+        "frontend lint enforcement"
+      ],
+      "description": "Build-template frontend includes an ESLint configuration with custom project-specific rules (e.g., disallowing BigInt values in React Query keys and requiring the InternetIdentityProvider to be present) to enforce consistent ICP/React Query/II integration patterns.",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-cute-cat-picture-to-the-success-celebration-ui-that-appears-after-the-user-clicks-the-yes-button-by-updating-the-successmessage-component-to-render-a-static-image-from-the-generated-assets-directory",
+      "title": "Add a cute cat picture to the success/celebration UI that appears after the user clicks the “Yes! 💕” button, by updating the SuccessMessage component to render a static image from the generated assets directory.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-the-required-generated-cat-image-asset-to-frontend-public-assets-generated-and-ensure-it-is-referenced-by-filename-consistently-from-the-react-ui",
+      "title": "Add the required generated cat image asset to frontend/public/assets/generated and ensure it is referenced by filename consistently from the React UI.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "On clicking “Yes”, display a cute cat picture on the celebration/success screen (in addition to existing effects).",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "architecturalNotes": [
+    "Frontend is a React SPA (React 18 style root) composed of small presentational components (FloatingHearts, Fireworks, SuccessMessage) and a stateful App container.",
+    "Styling uses Tailwind CSS with design tokens defined as CSS variables (OKLCH) and extended Tailwind theme entries for a Valentine color palette; custom keyframe animations are defined in global CSS and consumed via utility classes.",
+    "Celebration effects are implemented client-side: FloatingHearts/SuccessMessage use CSS animations and absolutely-positioned elements; Fireworks uses an SVG layer with a 60fps interval loop and simple physics (gravity, velocity) to animate rockets and particles.",
+    "TanStack React Query is initialized globally (QueryClientProvider). A dedicated useActor hook caches and recreates an ICP backend actor keyed by principal, and invalidates/refetches other queries when the actor changes.",
+    "Internet Identity integration is encapsulated in a Context Provider (InternetIdentityProvider) exposing identity state and login/logout lifecycle flags; it creates/loads an AuthClient on mount and supports long-lived delegations.",
+    "Backend is scaffolded as an ICP canister (Motoko) but currently defines an empty actor (no methods).",
+    "Repository now includes a separate build-template workspace (Docker/build/deploy scripts, ICP YAMLs, frontend/backend subtrees) intended as reusable scaffolding for builds and deployments.",
+    "A shadcn/ui-style component library is vendored under build-template/src/frontend/src/components/ui, providing a large set of reusable UI primitives separate from the Valentine app’s bespoke components.",
+    "A StorageClient utility module exists for client-side persistence/abstractions (frontend/src/utils/StorageClient.ts).",
+    "Build-template frontend now includes a dedicated ESLint configuration and custom lint rules (e.g., preventing BigInt in React Query keys and enforcing presence of InternetIdentityProvider) to codify expected ICP integration patterns."
+  ],
+  "knownIssues": [
+    "Fireworks.tsx useEffect depends on `nextId`, but `nextId` is updated on an interval; this causes the effect to rerun and create new intervals repeatedly, potentially leading to multiple concurrent timers and accelerated spawning/CPU usage. This should likely use an empty dependency array and a ref for IDs.",
+    "Fireworks animation uses setInterval for the render loop rather than requestAnimationFrame, which may be less efficient and can drift under load.",
+    "Fireworks uses `Date.now() + i` as particle IDs; rapid explosions can still risk collisions across frames.",
+    "App.tsx starts a 5s timeout to stop fireworks but does not clear it on unmount; minor leak risk if the component unmounts within that window.",
+    "Internet Identity and actor/query infrastructure appear unused by the current UI; could be template residue or incomplete integration.",
+    "Backend canister (backend/main.mo) is empty; any generated actor interface would have no callable methods, limiting usefulness of `useActor` unless more backend code exists elsewhere.",
+    "Two different global CSS files are present in the provided listing (frontend/src/index.css and frontend/index.css) with overlapping base variable definitions; depending on build configuration, this could cause confusion or inconsistent styling if both are included.",
+    "User reports fireworks are not exploding (only a few dots / no explosion visible) even after multiple redeploys; fireworks effect implementation may be broken or not triggering properly on “Yes”.",
+    "Deployment/live link reliability issue: m-and-i-adventure.icp.app repeatedly reported DNS not found / site can’t be reached after “live” deploys, suggesting DNS propagation or deployment registration problems."
+  ],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Cute cat illustration, pastel Valentine vibe, clean background/transparent cutout (cute-cat.dim_768x768.png)",
+  "generatedImages": [
+    {
+      "filename": "cute-cat.dim_768x768.png",
+      "description": "Cute cat illustration, pastel Valentine vibe, clean background/transparent cutout",
+      "targetWidth": 768,
+      "targetHeight": 768
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Valentine's Day Proposal Website",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0,
+  "requiresBackendChanges": false,
+  "requiresFrontendChanges": true
+}

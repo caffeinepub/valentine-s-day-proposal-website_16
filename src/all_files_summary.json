@@ -1,0 +1,18 @@
+{
+  "backend/main.mo": "Defines an empty Motoko actor with no methods or state, serving as a placeholder backend canister.",
+  "feature_evidence.json": "Feature evidence report documenting two frontend features related to adding and referencing a generated cute cat image in the SuccessMessage component, with high confidence.",
+  "frontend-file-summaries.txt": "JSON document containing brief human-written summaries of key frontend source files and their responsibilities.",
+  "frontend/index.css": "Global Tailwind CSS setup defining design tokens, color variables, and light/dark theme styles used across the application.",
+  "frontend/index.html": "HTML entry point that mounts the React application to the root div and loads the main TypeScript module.",
+  "frontend/src/App.tsx": "Main React application component implementing the Valentine proposal flow with Yes/No interactions, sound effects, fireworks, floating hearts, and success state handling.",
+  "frontend/src/components/Fireworks.tsx": "Canvas-like SVG animation component that launches and explodes fireworks using particles, requestAnimationFrame updates, and timed auto-stop behavior.",
+  "frontend/src/components/FloatingHearts.tsx": "Background animation component that renders multiple floating heart images with randomized positions, sizes, and animation timing.",
+  "frontend/src/components/SuccessMessage.tsx": "Celebration screen shown after clicking Yes, displaying animated hearts, congratulatory text, and a static cute cat image from generated assets.",
+  "frontend/src/hooks/useActor.ts": "Custom React hook that creates and caches a backend actor using React Query, handling authenticated and anonymous identities and invalidating dependent queries on change.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Implements an Internet Identity React context/provider and hook that creates and manages an AuthClient, loads/stores the user Identity, and exposes login/logout functions with detailed login status flags.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder module exporting nothing, indicating no backend queries are used in this frontend-only app.",
+  "frontend/src/index.css": "Defines Tailwind base layers, CSS variables for light/dark and Valentine themes, and custom animations (hearts, celebrations, fades) used throughout the UI.",
+  "frontend/src/main.tsx": "Application entry point that renders the React app, wiring up React Query and the InternetIdentityProvider and importing global styles.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration extending the theme with CSS-variable-based colors, Valentine palette tokens, custom radii, shadows, animations, and enabling plugins like typography and animations.",
+  "project_state.json": "Structured metadata describing the project’s current state, feature set, and versions for a Valentine-themed React app with ICP authentication scaffolding."
+}

@@ -1,0 +1,43 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Add generated cute cat image to the Success screen",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Render a static generated cute cat image on the SuccessMessage celebration UI after the user clicks “Yes! 💕”.",
+      "acceptanceCriteria": [
+        "After clicking “Yes! 💕”, the success screen shows a cute cat image in addition to the existing success text and celebration effects.",
+        "The cat image is loaded from a local static asset path under /assets/generated/ (not from an external URL).",
+        "The image includes appropriate English alt text (e.g., \"Cute cat\")."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/SuccessMessage.tsx",
+          "operation": "modify",
+          "description": "Update the SuccessMessage UI to render an additional static <img> that references the generated asset at frontend/public/assets/generated/cute-cat.dim_768x768.png, ensuring it appears alongside existing success text/celebration visuals and includes English alt text (e.g., \"Cute cat\")."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Add the required generated cat image asset under frontend/public/assets/generated and reference it consistently by filename from the React UI.",
+      "acceptanceCriteria": [
+        "The new cat image file exists at frontend/public/assets/generated with the exact filename specified in imageRequirements.required.",
+        "The UI successfully renders the image without broken links in the deployed build."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/cute-cat.dim_768x768.png",
+          "operation": "create",
+          "description": "Add the required generated image asset file (Cute cat illustration, pastel Valentine vibe, clean background/transparent cutout) at this exact path and filename so it can be served as a static asset in production."
+        },
+        {
+          "path": "frontend/src/components/SuccessMessage.tsx",
+          "operation": "modify",
+          "description": "Ensure the SuccessMessage component references the cat image asset by the exact static path /assets/generated/cute-cat.dim_768x768.png to avoid broken links across dev and deployed builds."
+        }
+      ]
+    }
+  ]
+}

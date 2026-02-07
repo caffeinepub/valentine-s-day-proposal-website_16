@@ -1,0 +1,9 @@
+{
+  "frontend/src/App.tsx": "Main application component featuring the Valentine's Day proposal with interactive Yes/No buttons, state management for success message and fireworks with proper timeout cleanup using refs, cycling funny rejection texts for the No button, floating hearts on solid pink background, and plays a cute bubbly sound effect with fireworks animation when Yes is clicked.",
+  "frontend/src/components/FloatingHearts.tsx": "Component that renders 30 animated floating purple hearts in the background with increased spawn frequency (reduced delays 0-3s and faster durations 6-12s) for a denser romantic effect while maintaining smooth performance.",
+  "frontend/src/components/SuccessMessage.tsx": "Success screen component displayed after clicking Yes, featuring celebration hearts animation, congratulatory message, and a cute cat image displayed below the success text.",
+  "frontend/src/index.css": "Global styles with Valentine's Day color palette in OKLCH format including new red color token, custom animations for floating hearts and celebration effects, and solid pink body background.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with Valentine's Day color tokens (valentine-pink, valentine-purple, valentine-deep, valentine-red) for consistent theming.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file as no backend queries are required for this frontend-only application.",
+  "frontend/src/components/Fireworks.tsx": "Fireworks animation component that creates colorful firework explosions with large glowing particles, visible trails, and SVG filters for dramatic burst effects, using React state with requestAnimationFrame for smooth 60fps animation with proper cleanup and re-renders, rendering as a non-interactive background layer (z-0) behind main content with proper SVG viewBox for coordinate mapping."
+}
